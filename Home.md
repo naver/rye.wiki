@@ -1,3 +1,3 @@
 Welcome to the rye wiki!
 
-[Rye git branch flow]
+[[Rye git branch flow]]
